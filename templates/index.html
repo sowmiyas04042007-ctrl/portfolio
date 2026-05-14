@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Portfolio</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<nav>
+    <h1>Sowmiya Portfolio</h1>
+</nav>
+
+<section>
+
+    <h2>About Me</h2>
+
+    <p>
+        I am interested in web development and Python.
+    </p>
+
+</section>
+
+<section>
+
+    <h2>Skills</h2>
+
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+    </ul>
+
+</section>
+
+<section>
+
+    <h2>Projects</h2>
+
+    <div>
+        <h3>Portfolio Website</h3>
+
+        <p>Created using HTML/CSS</p>
+    </div>
+
+</section>
+
+<section>
+
+    <h2>Contact</h2>
+
+    <form>
+
+        <input type="text"
+               placeholder="Enter Name">
+
+        <br><br>
+
+        <input type="email"
+               placeholder="Enter Email">
+
+        <br><br>
+
+        <textarea placeholder="Message"></textarea>
+
+        <br><br>
+
+        <button>
+            Send
+        </button>
+
+    </form>
+
+</section>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
